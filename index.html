@@ -1,0 +1,233 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulletin International</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ffffff;
+        }/* Bandeau dernière minute */
+    .top-bar {
+        background-color: #cc0000;
+        color: white;
+        padding: 10px 20px;
+        font-weight: bold;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* HEADER */
+    header {
+        background-color: #000000;
+        color: white;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 26px;
+    }
+
+    nav a {
+        color: white;
+        margin-left: 20px;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    /* MAIN GRID */
+    .container {
+        max-width: 1200px;
+        margin: 30px auto;
+        padding: 0 20px;
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 30px;
+    }
+
+    .main-news img {
+        width: 100%;
+        border-radius: 8px;
+    }
+
+    .main-news h2 {
+        font-size: 28px;
+        margin: 15px 0;
+    }
+
+    .main-news p {
+        color: #444;
+    }
+
+    .sidebar .card {
+        border-bottom: 1px solid #ddd;
+        padding: 15px 0;
+    }
+
+    .sidebar .card img {
+        width: 100%;
+        border-radius: 5px;
+        margin-bottom: 8px;
+    }
+
+    .sidebar .card h3 {
+        margin: 0;
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 20px;
+        margin: 40px 0 20px;
+        border-left: 5px solid #cc0000;
+        padding-left: 10px;
+    }
+
+    .grid-news {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .grid-news .card {
+        border: 1px solid #eee;
+        padding: 15px;
+        border-radius: 8px;
+    }
+
+    .grid-news .card img {
+        width: 100%;
+        border-radius: 5px;
+        margin-bottom: 8px;
+    }
+
+    .grid-news .card h4 {
+        margin-top: 0;
+    }
+
+    footer {
+        background: #111;
+        color: #aaa;
+        text-align: center;
+        padding: 20px;
+        margin-top: 50px;
+        font-size: 14px;
+    }
+
+    @media(max-width: 900px) {
+        .container {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+</head>
+<body><div class="top-bar"> DERNIÈRE MINUTE : Suivez l'actualité internationale en temps réel</div><header>
+    <h1>BULLETIN INTERNATIONAL</h1>
+    <nav>
+        <a href="#">Accueil</a>
+        <a href="#">Monde</a>
+        <a href="#">Politique</a>
+        <a href="#">Économie</a>
+        <a href="#">Conflits</a>
+        <a href="#">Analyses</a>
+    </nav>
+</header><div class="container"><!-- MAIN NEWS -->
+<div class="main-news">
+    <img src="https://via.placeholder.com/800x400?text=Actualité+Principale" alt="Actualité principale">
+    <h2>Crise diplomatique majeure entre grandes puissances</h2>
+    <p>Les tensions montent après une série de déclarations officielles et de mouvements militaires stratégiques. Les analystes redoutent une escalade régionale.</p>
+</div>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <div class="card">
+        <img src="https://via.placeholder.com/300x150?text=Sommet+International" alt="Sommet international">
+        <h3>Sommet international d'urgence</h3>
+    </div>
+    <div class="card">
+        <img src="https://via.placeholder.com/300x150?text=Accord+Économique" alt="Accord économique">
+        <h3>Nouvel accord économique en Asie</h3>
+    </div>
+    <div class="card">
+        <img src="https://via.placeholder.com/300x150?text=Moyen-Orient" alt="Moyen-Orient">
+        <h3>Situation sécuritaire au Moyen-Orient</h3>
+    </div>
+    <div class="card">
+        <img src="https://via.placeholder.com/300x150?text=Analyse+Stratégique" alt="Analyse stratégique">
+        <h3>Analyse : Vers un monde multipolaire ?</h3>
+    </div>
+</div>
+
+</div><!-- À LA UNE --><div class="container">
+    <div style="grid-column: 1 / -1;">
+        <div class="section-title">À LA UNE</div>
+        <div class="grid-news">
+            <div class="card">
+                <img src="https://via.placeholder.com/250x150?text=Élections" alt="Élections">
+                <h4>Élections sous tension en Europe</h4>
+                <p>Les résultats pourraient redessiner l'équilibre politique régional.</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/250x150?text=Énergie" alt="Énergie">
+                <h4>Hausse des prix de l'énergie</h4>
+                <p>Les marchés mondiaux réagissent aux nouvelles sanctions économiques.</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/250x150?text=Militaire" alt="Militaire">
+                <h4>Renforcement militaire stratégique</h4>
+                <p>Des exercices conjoints inquiètent la communauté internationale.</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/250x150?text=Diplomatie" alt="Diplomatie">
+                <h4>Diplomatie africaine en mutation</h4>
+                <p>Plusieurs États réévaluent leurs alliances stratégiques.</p>
+            </div>
+        </div>
+    </div>
+</div><!-- ANALYSES GEOPOLITIQUES --><div class="container">
+    <div style="grid-column: 1 / -1;">
+        <div class="section-title">Analyses Géopolitiques</div>
+        <div class="grid-news">
+            <div class="card">
+                <img src="https://via.placeholder.com/250x150?text=Sanctions" alt="Sanctions">
+                <h4>Impact des sanctions internationales</h4>
+                <p>Comment les sanctions économiques modifient les stratégies des grandes puissances.</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/250x150?text=Multipolarité" alt="Multipolarité">
+                <h4>Multipolarité et nouveaux équilibres</h4>
+                <p>Analyse des blocs émergents et des alliances stratégiques mondiales.</p>
+            </div>
+        </div>
+    </div>
+</div><footer>
+    © 2026 Bulletin International | L’essentiel de l’actualité mondiale
+</footer><script>
+    const headlines = [
+        "Sommet international d'urgence",
+        "Nouvel accord économique en Asie",
+        "Situation sécuritaire au Moyen-Orient",
+        "Analyse : Vers un monde multipolaire ?"
+    ];
+
+    let index = 0;
+    const banner = document.querySelector('.top-bar');
+
+    function rotateHeadline() {
+        banner.textContent = " DERNIÈRE MINUTE : " + headlines[index];
+        index = (index + 1) % headlines.length;
+    }
+
+    setInterval(rotateHeadline, 4000);
+    rotateHeadline();
+</script></body>
+</html>
